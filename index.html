@@ -18,7 +18,7 @@
         <!-- Logo and name -->
         <a class="brand" href="index.html" aria-label="Jonathon A. Fernelius home">
           <span class="brand-mark">
-            <img src="images/jaf-logo.png" alt="jaf">
+            <img src="images/jaf-logo.png" alt="jaf logo">
           </span>
           <span class="brand-name">Jonathon A. Fernelius<span class="brand-dot">.</span></span>
         </a>
@@ -40,9 +40,6 @@
       <!-- First impression: introduction, portrait, and primary links. -->
       <section class="hero container">
         <div class="hero-copy">
-          <p class="eyebrow">
-            <span class="status-pulse"></span> INFORMATION SYSTEMS • Provo, Utah
-          </p>
           <!-- Name and intro -->
           <h1>
             Hello! My name is <br><span class="gradient-text">Jonathon A. Fernelius.</span><br>I solve problems for people.
@@ -92,19 +89,28 @@
           <!-- Float tags in hero -->
           <span class="float-tag tag-data"><span>▥</span> DATA</span><span class="float-tag tag-people"><span>𐩮</span> PEOPLE</span><span class="float-tag tag-systems"><span>⌘</span> SYSTEMS</span>
         </div>
-        <!-- Link to about me page -->
-        
       </section>
+
+      <!-- Keep the resume easy to find between the introduction and personal story. -->
+      <section class="about-resume-section container" aria-label="Resume">
+        <div class="about-resume-bar">
+          <div class="about-resume-copy">
+            <p class="eyebrow">WANT THE QUICK OVERVIEW?</p>
+            <p>View my resume for a concise look at my experience and education.</p>
+          </div>
+          <a class="button button-primary about-resume-button" href="files/Jonathon-Fernelius-Resume.pdf" target="_blank">
+            View resume <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
       <!-- A short preview of the featured projects. -->
       <section class="section projects-section" id="featured-work">
         <div class="container">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">
-                01 / SELECTED WORK
-              </p>
               <h2>
-                Projects with <span class="gradient-text">purpose.</span>
+                A few selected works
               </h2>
             </div>
             <a class="text-link" href="pages/projects.html">View all projects <span>↗</span></a>
@@ -112,8 +118,8 @@
           <div class="project-grid">
             <!-- Project cards -->
             <article class="project-card project-primary">
-              <div class="project-art coursewise-art">
-                <img src="images/Coursewise-picture.png" alt="Coursewise app picture">
+              <div class="project-art solomon-image">
+                <img src="images/solomon.svg" alt="Solomon Rise & Care Logo">
               </div>
               <div class="project-info">
                 <div class="project-title-row">
@@ -122,21 +128,27 @@
                       WEBSITE • SCHOOL PROJECT
                     </p>
                     <h3>
-                      Coursewise: Student Task Manager
+                      Solomon Rise & Care
                     </h3>
                   </div>
-                  <a class="circle-link" href="pages/projects.html#coursewise-card" aria-label="Read project details">↗</a>
+                  <a class="circle-link" href="pages/projects.html#solomon-card" aria-label="Read project details">↗</a>
                 </div>
                 <p>
-                  A full-stack web app with the goal of taking the hassle out of managing a to-do list for students with a simplistic design and the ability to import large amounts of assignments from Canvas in an instant.
+                  A functioning public website, admin page, and PWA for field work built as part of a case competition for the non-profit organization Solomon Rise & Care. I acted as Product Owner deciding the product direction, handled all database functionality, and built the admin page.
                 </p>
                 <div class="tag-list">
-                  <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>AI</span>
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>Amazon Elastic Beanstalk</span>
+                  <span>Amazon Aurora</span>
+                  <span>Amazon S3</span>
+                  <span>AI</span>
+                  <span>Progressive Web App</span>
                 </div>
                 <div class="project-card-links" aria-label="Coursewise links">
-                  <a href="https://jonfern.win/Coursewise" target="_blank">View Website <span aria-hidden="true">↗</span></a>
-                  <a href="https://github.com/jonathonfernelius/Coursewise" target="_blank">Repository <span aria-hidden="true">↗</span></a>
-                  <a href="https://youtu.be/PurlXVpGRdY" target="_blank">Demo Video <span aria-hidden="true">↗</span></a>
+                  <a href="https://github.com/jonathonfernelius/INTEX-CSS-Gatekeepers" target="_blank">Repository <span aria-hidden="true">↗</span></a>
+                  <a href="https://youtu.be/" target="_blank">Demo Video <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
             </article>
@@ -176,9 +188,6 @@
       <section class="section container skills-section">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">
-              02 / MY TOOLKIT
-            </p>
             <h2>
               Tools I use to <span class="muted-heading">get things done.</span>
             </h2>
@@ -220,9 +229,6 @@
       <section class="contact-band" id="contact">
         <div class="container contact-inner">
           <div>
-            <p class="eyebrow">
-              03 / YOUR NEXT TEAMMATE?
-            </p>
             <h2>
               Let’s make something<br><span class="gradient-text">useful together.</span>
             </h2>
