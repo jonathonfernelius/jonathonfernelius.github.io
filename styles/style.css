@@ -661,11 +661,33 @@ button {
   gap: 18px;
   margin-top: 19px;
   color: #8797ab;
-  font: 15px var(--mono);
+}
+
+.social-links a {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: inherit;
+  transition: color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.social-links svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: var(--cyan);
+  border-color: rgba(98, 230, 210, .55);
 }
 
 .social-links a:hover {
-  color: var(--cyan);
+  transform: translateY(-2px);
 }
 
 .site-footer {
@@ -884,11 +906,13 @@ button {
 }
 
 .portfolio-project-info {
+  position: relative;
   display: flex;
   flex: 1;
   flex-direction: column;
   align-items: flex-start;
-  padding: 19px;
+  /* Reserve room for the pinned footer; extra content space stays above it. */
+  padding: 19px 19px 80px;
 }
 
 .project-card-category {
@@ -913,7 +937,6 @@ button {
 
 .project-card-tags {
   gap: 6px;
-  margin-top: auto;
 }
 
 .project-card-tags span {
@@ -926,16 +949,28 @@ button {
 }
 
 .project-card-links {
-  width: 100%;
   gap: 8px 16px;
   margin-top: 16px;
   padding-top: 13px;
   border-top: 1px solid var(--line);
 }
 
+/* Pin only the Projects page footer; Home page links remain in normal flow. */
+.portfolio-project-info > .project-card-links {
+  position: absolute;
+  right: 19px;
+  bottom: 19px;
+  left: 19px;
+  margin-top: 0;
+}
+
 .project-card-links a {
   color: #c6d4e4;
   font-size: 11px;
+}
+
+.project-card-links a:hover {
+  text-decoration: underline;
 }
 
 .project-card-links span span {

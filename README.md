@@ -1,20 +1,24 @@
 # Jonathon Fernelius Portfolio
 
-This repository contains the static portfolio website for Jonathon A. Fernelius.
+A responsive personal portfolio for Jonathon A. Fernelius. The site introduces my background, highlights selected projects, and provides ways to get in touch.
+
+## Pages and features
+
+- **Home** (`index.html`): introduction, featured projects, and contact information.
+- **About** (`pages/about.html`): personal story, experience, resume link, and a photo carousel.
+- **Projects** (`pages/projects.html`): project cards with category filters and text search.
+- **Responsive layout**: shared navigation and page layouts adapt to smaller screens.
 
 ## Project structure
 
-- `index.html` contains the home page and featured project summaries.
-- `pages/about.html` contains personal background, education, experience, and the photo carousel.
-- `pages/projects.html` contains the searchable, filterable project card grid.
-- `styles/style.css` contains shared styles, page layouts, project cards, and responsive rules.
-- `scripts/main.js` contains shared navigation, project filtering, and photo carousel interactions.
-- `images/` contains the portfolio logo, portrait, and project imagery.
+- `styles/style.css` — shared colors, typography, layouts, and responsive styles.
+- `scripts/main.js` — mobile navigation, project search and filters, and photo carousel controls.
+- `images/` — logo, portraits, and project images.
 
-## Preview locally
+## Run locally
 
-Open `index.html` in a browser. The site uses relative paths and does not require a build step.
+No dependencies or build step are required. Open `index.html` in a browser to preview the site. You can also serve the repository with a local web server while editing.
 
-## Published site
+## Live site
 
-[jonathonfernelius.github.io/jonfern-portfolio](https://jonathonfernelius.github.io/jonfern-portfolio/)
+[jonfern.win](https://jonfern.win)
